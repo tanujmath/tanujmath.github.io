@@ -13,7 +13,7 @@ title: Home
 
 <div markdown="1">
 
-I am a Postdoctoral Fellow at [TIFR Centre for Applicable Mathematics](https://www.math.tifrbng.res.in/en). My mentor is [Prof. Sivaguru R](https://www.math.tifrbng.res.in/en/people/sivaguru). During the Jan-June 2026 semester, I was a Guest Faculty of Mathematics at [GGS Indraprastha University](http://ipu.ac.in/).
+I am a Postdoctoral Fellow at [TIFR Centre for Applicable Mathematics](https://www.math.tifrbng.res.in/en). My mentor is [Prof. Sivaguru R](https://www.math.tifrbng.res.in/en/people/sivaguru).
 
 My research interest lies in function theory of Several Complex Variables, with a particular focus on the $\bar\partial$-Neumann problem.
 

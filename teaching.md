@@ -17,6 +17,8 @@ permalink: /teaching/
 
 ## Teaching Assistant
 
+- Served as a Teaching Assistant for the graduate Complex Analysis course at TIFR CAM - [MTH-203.4](https://www.math.tifrbng.res.in/en/academic/course/mth-203.4)
+
 - Served as a **Recitation Leader** and **Python Lab Instructor** for the Engineering Calculus sequence - [MATH 150](https://artsci.tamu.edu/mathematics/academics/courses/descriptions/math150.html), [MATH 151](https://artsci.tamu.edu/mathematics/academics/courses/descriptions/math151.html), and [MATH 152](https://artsci.tamu.edu/mathematics/academics/courses/descriptions/math152.html) - on multiple occasions at Texas A&M University.
 
 - Served as a **Grader** for several undergraduate and graduate courses at Texas A&M University, including [MATH 618: Complex Variables II](https://artsci.tamu.edu/mathematics/academics/courses/descriptions/math618.html), [MATH 617: Complex Variables I](https://artsci.tamu.edu/mathematics/academics/courses/descriptions/math617.html), [MATH 407: Complex Variables](https://artsci.tamu.edu/mathematics/academics/courses/descriptions/math407.html), [MATH 311: Topics in Applied Mathematics I](https://artsci.tamu.edu/mathematics/academics/courses/descriptions/math311.html), and [MATH 308 (Honors): Differential Equations](https://artsci.tamu.edu/mathematics/academics/courses/descriptions/math308.html).

@@ -20,11 +20,8 @@ permalink: /research/
 
 # Invited and Seminar Talks
 
-* **May 12, 2026**, DF index and global regularity of the complex Green operator
-  [Research Talk](https://ksom.res.in/activities/colloquia-seminars/#research-talk-tanuj-gupta-may-12-2026), Kerala School of Mathematics
-
-* **May 6, 2026**, DF index and global regularity of the complex Green operator
-  [Analysis Seminar](https://www.math.iitb.ac.in/webcal/view_entry.php?id=2010&date=20260506), IIT Bombay
+* **December 16, 2026**, DF index and regularity in the $\bar\partial$-Neumann problem
+  [Interactions in Several Complex Variables](https://sites.google.com/iiserkol.ac.in/iscv2026/), IISER Kolkata
 
 * **February 1, 2024**, Restriction Operator between Bergman Spaces
   [Complex Analysis and Operator Theory Seminar](http://www.math.utoledo.edu/~tle20/seminar/index.html), University of Toledo
@@ -36,9 +33,6 @@ permalink: /research/
   [SIAM TX-LA Sectional Meeting](https://userweb.ucs.louisiana.edu/~C00424602/SIAMTXLA2023/index.html), University of Louisiana
 
 * **October 12, 2023**, Core of a Distribution
-  [Mathematics Graduate Student Organization Seminar](https://sites.google.com/tamu.edu/tamugso/home), Texas A&M University
-
-* **September 22, 2022**, A Glimpse into the Complex World
   [Mathematics Graduate Student Organization Seminar](https://sites.google.com/tamu.edu/tamugso/home), Texas A&M University
 
 * **April 23, 2022**, Introduction to Bergman Kernel
